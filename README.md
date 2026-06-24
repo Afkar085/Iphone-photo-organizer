@@ -1,4 +1,4 @@
-# iPhone Photo Importer
+# Photo Importer
 
 A Windows desktop app that imports photos and videos from your LocalSend
 folder into a `Year / Month` library on a target drive — fully offline,
